@@ -5,7 +5,9 @@ ui <- navbarPage("Production Planning",
                  tabPanel("Moving Average", moving_average_ui("moving_average")),
                  tabPanel("Best N (MA)", ma_n_ui("ma_n")),
                  tabPanel("Forecasting", forecasting_ui("forecasting")),
-                 tabPanel("Aggregate Planning", aggregate_planning_ui("aggregate_planning"))
+                 tabPanel("Aggregate Planning", aggregate_planning_ui("aggregate_planning")),
+                 tabPanel("Facility Layout", facility_layout_ui("facility_layout")),
+                 tabPanel("Facility Location", facility_location_ui("facility_location"))
 )
 
 server <- function(input, output, session) {
@@ -14,6 +16,8 @@ server <- function(input, output, session) {
   ma_n_server("ma_n")
   forecasting_server("forecasting")
   aggregate_planning_server("aggregate_planning")
+  facility_layout_server("facility_layout")
+  facility_location_server("facility_location")
 }
 
 shinyApp(ui, server)

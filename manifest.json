@@ -2189,13 +2189,19 @@
       "checksum": "05bdb783ee6514c8c072e47680af8ff7"
     },
     "app.R": {
-      "checksum": "5b533431da505802af04e6a07d22662d"
+      "checksum": "0e51ecc45c2a58304d3179794a2d20b7"
     },
     "data/sample_demand.csv": {
       "checksum": "4630a6ef610c10da6ba224650f6f351b"
     },
     "R/aggregate_planning.R": {
       "checksum": "c86eba40451ef43a9ba68dee973bcf17"
+    },
+    "R/facility_layout.R": {
+      "checksum": "c119f9df0df2c40c820583c43fa99d2e"
+    },
+    "R/facility_location.R": {
+      "checksum": "ac5979dd99be1e84a9e8f0e0a6d3b705"
     },
     "R/forecasting.R": {
       "checksum": "84f18884efe457a2de484f944877a7d7"
